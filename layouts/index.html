@@ -1,0 +1,4 @@
+{{- range seq 20 -}}
+  {{- $t := site.Taxonomies.tags -}}
+  {{- warnf "P title=%q rel=%q" $t.Page.Title $t.Page.RelPermalink -}}
+{{- end -}}

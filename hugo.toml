@@ -1,0 +1,6 @@
+baseURL = 'https://example.org/'
+title   = 'repro'
+disableKinds = ['RSS', 'sitemap', 'robotsTXT', '404']
+
+[taxonomies]
+tag = 'tags'
